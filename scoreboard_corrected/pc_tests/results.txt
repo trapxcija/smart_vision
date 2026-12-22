@@ -1,0 +1,380 @@
+1 PASS PASS
+     [['1', 'T1', 'T2', 'Start'], ['2', 'T3', 'T4', 'Start']]
+     [['1', 'T1', 'T2', 'Start'], ['2', 'T3', 'T4', 'Start']]
+2 PASS PASS
+     ('0', '0')
+     ('0', '0')
+3 PASS PASS
+     ('2', '1') panel ['00:', '00', 'T1', 'T2', '02', '01', '00:', '00']
+     ('2', '1') panel ['00:', '00', 'T1', 'T2', '02', '01', '00:', '00']
+4 PASS PASS
+     ['1', 'T1', 'T2', 'T2']
+     ['1', 'T1', 'T2', 'T2']
+5 PASS PASS
+     accepted by form: False
+     accepted by form: False
+6 FAIL PASS
+     ['1', 'T1', 'T2', 'DRAW']
+     ['1', 'T1', 'T2', 'T1']
+7 FAIL PASS
+     score 0 panel ['T1', 'T2', '00', '00', '00:', '00']
+     score 3 panel ['T1', 'T2', '03', '00', '00:', '00']
+8 FAIL PASS
+     05/form_matches.html {'type': 'MATCHES', 'MATCH0': ['T1', 'T2'], 'MATCH1': ['T3', 'T4'], 'length': 2, 'MATCH0WIN': 'T1'}
+     .0.1:8405/start.html {'type': 'MATCHES'}
+9 FAIL PASS
+     ['3', 'T5', '', 'Start']
+     ['3', 'T5', '-', 'T5']
+10 FAIL PASS
+     ['1', 'T1', 'T2', 'T2']
+     ['1', 'T1', 'T2', 'T1']
+11 FAIL PASS
+     ['1', 'T1', 'T2', 'T2']
+     ['1', 'T1', 'T2', 'T1']
+12 FAIL PASS
+     first match timer True, second match timer True
+     first match timer True, second match timer False
+13 FAIL PASS
+     ['1', 'N0', 'N1', 'T1']
+     ['1', 'N0', 'N1', 'Start']
+14 PASS PASS
+     ('2', '1') panel ['00:', '00', 'T1', 'T2', '02', '01', '00:', '00']
+     ('2', '1') panel ['00:', '00', 'T1', 'T2', '02', '01', '00:', '00']
+
+=================================================================
+==3000==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f10432fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5629ed7c06d8 in setup() orig/esp32.ino:201
+    #2 0x5629ed7c35e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f1042a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f1042a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5629ed7b4a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4236==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fd3144fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x559e19ff12b7 in setup() fix/esp32.ino:227
+    #2 0x559e19ff3f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fd313c2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fd313c2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x559e19fe3ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4040==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fecb3efe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x564e35c982b7 in setup() fix/esp32.ino:227
+    #2 0x564e35c9af21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fecb362a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fecb362a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x564e35c8aab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3940==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f8149efe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5625af6e32b7 in setup() fix/esp32.ino:227
+    #2 0x5625af6e5f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f814962a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f814962a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5625af6d5ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4078==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fee456fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55d7be18f2b7 in setup() fix/esp32.ino:227
+    #2 0x55d7be191f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fee44e2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fee44e2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55d7be181ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3305==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f8c610fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55f2aa24e6d8 in setup() orig/esp32.ino:201
+    #2 0x55f2aa2515e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f8c6082a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f8c6082a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55f2aa242a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4342==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa596efe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55c5a2cc32b7 in setup() fix/esp32.ino:227
+    #2 0x55c5a2cc5f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fa59662a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa59662a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55c5a2cb5ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3563==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f73db4fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5572a78bb6d8 in setup() orig/esp32.ino:201
+    #2 0x5572a78be5e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f73dac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f73dac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5572a78afa74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3209==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f98892fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55bd783dd6d8 in setup() orig/esp32.ino:201
+    #2 0x55bd783e05e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f9888a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f9888a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55bd783d1a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3394==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa61f6fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x559695a196d8 in setup() orig/esp32.ino:201
+    #2 0x559695a1c5e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fa61ee2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa61ee2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x559695a0da74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3502==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa6cb4fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x559991b736d8 in setup() orig/esp32.ino:201
+    #2 0x559991b765e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fa6cac2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa6cac2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x559991b67a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3802==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fa9464fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5641429212b7 in setup() fix/esp32.ino:227
+    #2 0x564142923f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fa945c2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fa945c2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x564142913ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4128==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f3df2efe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55ac1de9a2b7 in setup() fix/esp32.ino:227
+    #2 0x55ac1de9cf21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f3df262a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f3df262a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55ac1de8cab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3121==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fb0142fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55fd910b86d8 in setup() orig/esp32.ino:201
+    #2 0x55fd910bb5e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fb013a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fb013a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55fd910aca74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4297==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f07952fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55839ad582b7 in setup() fix/esp32.ino:227
+    #2 0x55839ad5af21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f0794a2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f0794a2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55839ad4aab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3255==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fd3caafe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55b3aa6d46d8 in setup() orig/esp32.ino:201
+    #2 0x55b3aa6d75e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fd3ca22a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fd3ca22a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55b3aa6c8a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3444==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fcd46cfe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x56033e4046d8 in setup() orig/esp32.ino:201
+    #2 0x56033e4075e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fcd4642a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fcd4642a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x56033e3f8a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3608==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fcd2fafe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x563f53d7c6d8 in setup() orig/esp32.ino:201
+    #2 0x563f53d7f5e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fcd2f22a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fcd2f22a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x563f53d70a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3741==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fc6f8cfe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x5652a82022b7 in setup() fix/esp32.ino:227
+    #2 0x5652a8204f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fc6f842a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fc6f842a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x5652a81f4ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3163==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fe1e28fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x560aa20c76d8 in setup() orig/esp32.ino:201
+    #2 0x560aa20ca5e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fe1e202a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fe1e202a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x560aa20bba74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3894==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f867aefe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x564625fe92b7 in setup() fix/esp32.ino:227
+    #2 0x564625febf21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f867a62a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f867a62a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x564625fdbab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==4178==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fcf71efe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x56124efe72b7 in setup() fix/esp32.ino:227
+    #2 0x56124efe9f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fcf7162a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fcf7162a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x56124efd9ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3986==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fd75acfe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55890a1262b7 in setup() fix/esp32.ino:227
+    #2 0x55890a128f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fd75a42a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fd75a42a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55890a118ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3344==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f2662afe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x561cb98ef6d8 in setup() orig/esp32.ino:201
+    #2 0x561cb98f25e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f266222a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f266222a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x561cb98e3a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3071==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7fcfaf6fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55d0ab8536d8 in setup() orig/esp32.ino:201
+    #2 0x55d0ab8565e9 in main /home/claude/fw/m32.cpp:7
+    #3 0x7fcfaee2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7fcfaee2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55d0ab847a74 in _start (/home/claude/fw/orig/a32+0x6a74) (BuildId: 4a24fca4368a9325d927e18d8448807218511645)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
+
+=================================================================
+==3852==ERROR: LeakSanitizer: detected memory leaks
+
+Direct leak of 8 byte(s) in 1 object(s) allocated from:
+    #0 0x7f68c76fe548 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:95
+    #1 0x55a4be6572b7 in setup() fix/esp32.ino:227
+    #2 0x55a4be659f21 in main /home/claude/fw/m32.cpp:7
+    #3 0x7f68c6e2a1c9 in __libc_start_call_main ../sysdeps/nptl/libc_start_call_main.h:58
+    #4 0x7f68c6e2a28a in __libc_start_main_impl ../csu/libc-start.c:360
+    #5 0x55a4be649ab4 in _start (/home/claude/fw/fix/a32+0x6ab4) (BuildId: 8ea13de75bd7576c8cf27540118d35699eab8cb5)
+
+SUMMARY: AddressSanitizer: 8 byte(s) leaked in 1 allocation(s).
